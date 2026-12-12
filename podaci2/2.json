@@ -1,0 +1,1545 @@
+[
+  {
+    "team_owner": "MILAN KRUNIĆ",
+    "team_name": "INCZ",
+    "round": 2,
+    "total_points": 161.65,
+    "players": [
+      {
+        "name": "Wright",
+        "position": "C",
+        "points": 17.6,
+        "role": "starter",
+        "captain": false,
+        "raw_points": 17.6,
+        "full_name": "Moses Wright",
+        "player_id": 3843,
+        "quotation": 13.7,
+        "club": "MIL",
+        "opponent": "VIR"
+      },
+      {
+        "name": "Lessort",
+        "position": "C",
+        "points": 24.2,
+        "role": "starter",
+        "captain": false,
+        "raw_points": 24.2,
+        "full_name": "Mathias Lessort",
+        "player_id": 3768,
+        "quotation": 15,
+        "club": "PAO",
+        "opponent": "ASV"
+      },
+      {
+        "name": "Vezenkov",
+        "position": "F",
+        "points": 57.2,
+        "role": "starter",
+        "captain": true,
+        "raw_points": 28.6,
+        "full_name": "Sasha Vezenkov",
+        "player_id": 3766,
+        "quotation": 17.6,
+        "club": "OLY",
+        "opponent": "ZAL"
+      },
+      {
+        "name": "Parra",
+        "position": "F",
+        "points": 7.0,
+        "role": "starter",
+        "captain": false,
+        "raw_points": 7.0,
+        "full_name": "Joel Parra",
+        "player_id": 3973,
+        "quotation": 6.7,
+        "club": "BAR",
+        "opponent": "DUB"
+      },
+      {
+        "name": "Jones",
+        "position": "G",
+        "points": 28.6,
+        "role": "starter",
+        "captain": false,
+        "raw_points": 28.6,
+        "full_name": "Carlik Jones",
+        "player_id": 3791,
+        "quotation": 14.5,
+        "club": "PAR",
+        "opponent": "PBB"
+      },
+      {
+        "name": "Fodzo Dada",
+        "position": "G",
+        "points": -1.0,
+        "role": "6th man",
+        "captain": false,
+        "raw_points": -1.0,
+        "full_name": "Marc-owen Fodzo Dada",
+        "player_id": 11521,
+        "quotation": 5.3,
+        "club": "ASV",
+        "opponent": "PAO"
+      },
+      {
+        "name": "Obradovic",
+        "position": "HC",
+        "points": 25.0,
+        "role": "coach",
+        "captain": false,
+        "raw_points": 25.0,
+        "full_name": "Zeljko Obradovic",
+        "player_id": 3868,
+        "quotation": 10.3,
+        "club": "PAO",
+        "opponent": "ASV"
+      },
+      {
+        "name": "Miljenovic",
+        "position": "G",
+        "points": -0.5,
+        "role": "bench",
+        "captain": false,
+        "raw_points": -1.0,
+        "full_name": "Stefan Miljenovic",
+        "player_id": 7246,
+        "quotation": 4,
+        "club": "CZV",
+        "opponent": "HTA"
+      },
+      {
+        "name": "Abalde",
+        "position": "F",
+        "points": 3.0,
+        "role": "bench",
+        "captain": false,
+        "raw_points": 6.0,
+        "full_name": "Alberto Abalde",
+        "player_id": 3991,
+        "quotation": 4.3,
+        "club": "RMB",
+        "opponent": "EFS"
+      },
+      {
+        "name": "Tonut",
+        "position": "G",
+        "points": 0.0,
+        "role": "bench",
+        "captain": false,
+        "raw_points": 0.0,
+        "full_name": "Stefano Tonut",
+        "player_id": 3997,
+        "quotation": 4.1,
+        "club": "MIL",
+        "opponent": "VIR"
+      },
+      {
+        "name": "Lakic",
+        "position": "F",
+        "points": 0.55,
+        "role": "bench",
+        "captain": false,
+        "raw_points": 1.1,
+        "full_name": "Arijan Lakic",
+        "player_id": 3976,
+        "quotation": 4,
+        "club": "PAR",
+        "opponent": "PBB"
+      }
+    ],
+    "fantasy_team_id": 2888754,
+    "season_points": 2082.65,
+    "global_rank": 48153,
+    "team_value_change": 1.4,
+    "num_trades": 4,
+    "wildcard_used": false,
+    "trades_in": [
+      {
+        "player_id": 3768,
+        "name": "Lessort",
+        "full_name": "Mathias Lessort",
+        "position": "C",
+        "club": "PAO",
+        "quotation": 15
+      },
+      {
+        "player_id": 3843,
+        "name": "Wright",
+        "full_name": "Moses Wright",
+        "position": "C",
+        "club": "MIL",
+        "quotation": 13.7
+      },
+      {
+        "player_id": 11521,
+        "name": "Fodzo Dada",
+        "full_name": "Marc-owen Fodzo Dada",
+        "position": "G",
+        "club": "ASV",
+        "quotation": 5.3
+      },
+      {
+        "player_id": 3868,
+        "name": "Obradovic",
+        "full_name": "Zeljko Obradovic",
+        "position": "HC",
+        "club": "PAO",
+        "quotation": 10.3
+      }
+    ],
+    "trades_out": [
+      {
+        "player_id": 4808,
+        "name": "Fernando",
+        "full_name": "Bruno Fernando",
+        "position": "C",
+        "club": "EFS",
+        "quotation": 10.3
+      },
+      {
+        "player_id": 11549,
+        "name": "Valanciunas",
+        "full_name": "Jonas Valanciunas",
+        "position": "C",
+        "club": "ZAL",
+        "quotation": 15.5
+      },
+      {
+        "player_id": 3899,
+        "name": "Edwards",
+        "full_name": "Carsen Edwards",
+        "position": "G",
+        "club": "ZAL",
+        "quotation": 11.4
+      },
+      {
+        "player_id": 4172,
+        "name": "Itoudis",
+        "full_name": "Dimitris Itoudis",
+        "position": "HC",
+        "club": "HTA",
+        "quotation": 8.5
+      }
+    ]
+  },
+  {
+    "team_owner": "JOVANA KOŠPIĆ",
+    "team_name": "Pcelice",
+    "round": 2,
+    "total_points": 155.55,
+    "players": [
+      {
+        "name": "Wright",
+        "position": "C",
+        "points": 17.6,
+        "role": "starter",
+        "captain": false,
+        "raw_points": 17.6,
+        "full_name": "Moses Wright",
+        "player_id": 3843,
+        "quotation": 13.7,
+        "club": "MIL",
+        "opponent": "VIR"
+      },
+      {
+        "name": "Taylor",
+        "position": "F",
+        "points": 14.3,
+        "role": "starter",
+        "captain": false,
+        "raw_points": 14.3,
+        "full_name": "Kameron Taylor",
+        "player_id": 7218,
+        "quotation": 12.6,
+        "club": "VBC",
+        "opponent": "KBA"
+      },
+      {
+        "name": "Shields",
+        "position": "F",
+        "points": 3.3,
+        "role": "starter",
+        "captain": false,
+        "raw_points": 3.3,
+        "full_name": "Shavon Shields",
+        "player_id": 3775,
+        "quotation": 12.5,
+        "club": "FBT",
+        "opponent": "BAY"
+      },
+      {
+        "name": "Francisco",
+        "position": "G",
+        "points": 27.5,
+        "role": "starter",
+        "captain": false,
+        "raw_points": 27.5,
+        "full_name": "Sylvain Francisco",
+        "player_id": 3887,
+        "quotation": 14.9,
+        "club": "PAO",
+        "opponent": "ASV"
+      },
+      {
+        "name": "Jones",
+        "position": "G",
+        "points": 57.2,
+        "role": "starter",
+        "captain": true,
+        "raw_points": 28.6,
+        "full_name": "Carlik Jones",
+        "player_id": 3791,
+        "quotation": 14.5,
+        "club": "PAR",
+        "opponent": "PBB"
+      },
+      {
+        "name": "Kalaitzakis",
+        "position": "G",
+        "points": 11.0,
+        "role": "6th man",
+        "captain": false,
+        "raw_points": 11.0,
+        "full_name": "Panagiotis Kalaitzakis",
+        "player_id": 4019,
+        "quotation": 4,
+        "club": "PAO",
+        "opponent": "ASV"
+      },
+      {
+        "name": "Albert",
+        "position": "HC",
+        "points": 25.0,
+        "role": "coach",
+        "captain": false,
+        "raw_points": 25.0,
+        "full_name": "Xavier Albert",
+        "player_id": 4255,
+        "quotation": 7.1,
+        "club": "VBC",
+        "opponent": "KBA"
+      },
+      {
+        "name": "Diop",
+        "position": "C",
+        "points": 0.0,
+        "role": "bench",
+        "captain": false,
+        "raw_points": 0.0,
+        "full_name": "Ousmane Diop",
+        "player_id": 4009,
+        "quotation": 4,
+        "club": "MIL",
+        "opponent": "VIR"
+      },
+      {
+        "name": "Saint-supery",
+        "position": "G",
+        "points": -0.9,
+        "role": "bench",
+        "captain": false,
+        "raw_points": -1.8,
+        "full_name": "Mario Saint-supery",
+        "player_id": 11540,
+        "quotation": 4.9,
+        "club": "VBC",
+        "opponent": "KBA"
+      },
+      {
+        "name": "Key",
+        "position": "F",
+        "points": 0.0,
+        "role": "bench",
+        "captain": false,
+        "raw_points": 0.0,
+        "full_name": "Braxton Key",
+        "player_id": 8727,
+        "quotation": 8.6,
+        "club": "FBT",
+        "opponent": "BAY"
+      },
+      {
+        "name": "Lakic",
+        "position": "F",
+        "points": 0.55,
+        "role": "bench",
+        "captain": false,
+        "raw_points": 1.1,
+        "full_name": "Arijan Lakic",
+        "player_id": 3976,
+        "quotation": 4,
+        "club": "PAR",
+        "opponent": "PBB"
+      }
+    ],
+    "fantasy_team_id": 2711451,
+    "season_points": 2098.6,
+    "global_rank": 68974,
+    "team_value_change": 0.7,
+    "num_trades": 2,
+    "wildcard_used": false,
+    "trades_in": [
+      {
+        "player_id": 7218,
+        "name": "Taylor",
+        "full_name": "Kameron Taylor",
+        "position": "F",
+        "club": "VBC",
+        "quotation": 12.6
+      },
+      {
+        "player_id": 4255,
+        "name": "Albert",
+        "full_name": "Xavier Albert",
+        "position": "HC",
+        "club": "VBC",
+        "quotation": 7.1
+      }
+    ],
+    "trades_out": [
+      {
+        "player_id": 3793,
+        "name": "Nwora",
+        "full_name": "Jordan Nwora",
+        "position": "F",
+        "club": "CZV",
+        "quotation": 13
+      },
+      {
+        "player_id": 3961,
+        "name": "Kattash",
+        "full_name": "Oded Kattash",
+        "position": "HC",
+        "club": "MTA",
+        "quotation": 6.5
+      }
+    ]
+  },
+  {
+    "team_owner": "MIROSLAV KOSPIC",
+    "team_name": "Vulinovi tigrovi",
+    "round": 2,
+    "total_points": 149.55,
+    "players": [
+      {
+        "name": "Lessort",
+        "position": "C",
+        "points": 24.2,
+        "role": "starter",
+        "captain": false,
+        "raw_points": 24.2,
+        "full_name": "Mathias Lessort",
+        "player_id": 3768,
+        "quotation": 15,
+        "club": "PAO",
+        "opponent": "ASV"
+      },
+      {
+        "name": "Saric",
+        "position": "F",
+        "points": 11.0,
+        "role": "starter",
+        "captain": false,
+        "raw_points": 11.0,
+        "full_name": "Dario Saric",
+        "player_id": 11487,
+        "quotation": 14.9,
+        "club": "EFS",
+        "opponent": "RMB"
+      },
+      {
+        "name": "Francisco",
+        "position": "G",
+        "points": 27.5,
+        "role": "starter",
+        "captain": false,
+        "raw_points": 27.5,
+        "full_name": "Sylvain Francisco",
+        "player_id": 3887,
+        "quotation": 14.9,
+        "club": "PAO",
+        "opponent": "ASV"
+      },
+      {
+        "name": "Jones",
+        "position": "G",
+        "points": 57.2,
+        "role": "starter",
+        "captain": true,
+        "raw_points": 28.6,
+        "full_name": "Carlik Jones",
+        "player_id": 3791,
+        "quotation": 14.5,
+        "club": "PAR",
+        "opponent": "PBB"
+      },
+      {
+        "name": "Fodzo Dada",
+        "position": "G",
+        "points": -1.0,
+        "role": "starter",
+        "captain": false,
+        "raw_points": -1.0,
+        "full_name": "Marc-owen Fodzo Dada",
+        "player_id": 11521,
+        "quotation": 5.3,
+        "club": "ASV",
+        "opponent": "PAO"
+      },
+      {
+        "name": "Abalde",
+        "position": "F",
+        "points": 6.0,
+        "role": "6th man",
+        "captain": false,
+        "raw_points": 6.0,
+        "full_name": "Alberto Abalde",
+        "player_id": 3991,
+        "quotation": 4.3,
+        "club": "RMB",
+        "opponent": "EFS"
+      },
+      {
+        "name": "Obradovic",
+        "position": "HC",
+        "points": 25.0,
+        "role": "coach",
+        "captain": false,
+        "raw_points": 25.0,
+        "full_name": "Zeljko Obradovic",
+        "player_id": 3868,
+        "quotation": 10.3,
+        "club": "PAO",
+        "opponent": "ASV"
+      },
+      {
+        "name": "Diop",
+        "position": "C",
+        "points": 0.0,
+        "role": "bench",
+        "captain": false,
+        "raw_points": 0.0,
+        "full_name": "Ousmane Diop",
+        "player_id": 4009,
+        "quotation": 4,
+        "club": "MIL",
+        "opponent": "VIR"
+      },
+      {
+        "name": "Key",
+        "position": "F",
+        "points": 0.0,
+        "role": "bench",
+        "captain": false,
+        "raw_points": 0.0,
+        "full_name": "Braxton Key",
+        "player_id": 8727,
+        "quotation": 8.6,
+        "club": "FBT",
+        "opponent": "BAY"
+      },
+      {
+        "name": "Saint-supery",
+        "position": "G",
+        "points": -0.9,
+        "role": "bench",
+        "captain": false,
+        "raw_points": -1.8,
+        "full_name": "Mario Saint-supery",
+        "player_id": 11540,
+        "quotation": 4.9,
+        "club": "VBC",
+        "opponent": "KBA"
+      },
+      {
+        "name": "Lakic",
+        "position": "F",
+        "points": 0.55,
+        "role": "bench",
+        "captain": false,
+        "raw_points": 1.1,
+        "full_name": "Arijan Lakic",
+        "player_id": 3976,
+        "quotation": 4,
+        "club": "PAR",
+        "opponent": "PBB"
+      }
+    ],
+    "fantasy_team_id": 2675187,
+    "season_points": 2306.4,
+    "global_rank": 91852,
+    "team_value_change": 0.5,
+    "num_trades": 4,
+    "wildcard_used": false,
+    "trades_in": [
+      {
+        "player_id": 8727,
+        "name": "Key",
+        "full_name": "Braxton Key",
+        "position": "F",
+        "club": "FBT",
+        "quotation": 8.6
+      },
+      {
+        "player_id": 11487,
+        "name": "Saric",
+        "full_name": "Dario Saric",
+        "position": "F",
+        "club": "EFS",
+        "quotation": 14.9
+      },
+      {
+        "player_id": 11521,
+        "name": "Fodzo Dada",
+        "full_name": "Marc-owen Fodzo Dada",
+        "position": "G",
+        "club": "ASV",
+        "quotation": 5.3
+      },
+      {
+        "player_id": 3868,
+        "name": "Obradovic",
+        "full_name": "Zeljko Obradovic",
+        "position": "HC",
+        "club": "PAO",
+        "quotation": 10.3
+      }
+    ],
+    "trades_out": [
+      {
+        "player_id": 3793,
+        "name": "Nwora",
+        "full_name": "Jordan Nwora",
+        "position": "F",
+        "club": "CZV",
+        "quotation": 13
+      },
+      {
+        "player_id": 3973,
+        "name": "Parra",
+        "full_name": "Joel Parra",
+        "position": "F",
+        "club": "BAR",
+        "quotation": 7
+      },
+      {
+        "player_id": 3808,
+        "name": "Miller-Mcintyre",
+        "full_name": "Codi Miller-Mcintyre",
+        "position": "G",
+        "club": "OLY",
+        "quotation": 11
+      },
+      {
+        "player_id": 3897,
+        "name": "Jasikevicius",
+        "full_name": "Saras Jasikevicius",
+        "position": "HC",
+        "club": "FBT",
+        "quotation": 9
+      }
+    ]
+  },
+  {
+    "team_owner": "FILIP RADOVANOVIĆ",
+    "team_name": "Madafaka KK",
+    "round": 2,
+    "total_points": 148.7,
+    "players": [
+      {
+        "name": "Oturu",
+        "position": "C",
+        "points": 9.9,
+        "role": "starter",
+        "captain": false,
+        "raw_points": 9.9,
+        "full_name": "Dan Oturu",
+        "player_id": 3857,
+        "quotation": 14.9,
+        "club": "HTA",
+        "opponent": "CZV"
+      },
+      {
+        "name": "Vezenkov",
+        "position": "F",
+        "points": 57.2,
+        "role": "starter",
+        "captain": true,
+        "raw_points": 28.6,
+        "full_name": "Sasha Vezenkov",
+        "player_id": 3766,
+        "quotation": 17.6,
+        "club": "OLY",
+        "opponent": "ZAL"
+      },
+      {
+        "name": "Jones",
+        "position": "G",
+        "points": 28.6,
+        "role": "starter",
+        "captain": false,
+        "raw_points": 28.6,
+        "full_name": "Carlik Jones",
+        "player_id": 3791,
+        "quotation": 14.5,
+        "club": "PAR",
+        "opponent": "PBB"
+      },
+      {
+        "name": "Hall",
+        "position": "G",
+        "points": 11.0,
+        "role": "starter",
+        "captain": false,
+        "raw_points": 11.0,
+        "full_name": "Devon Hall",
+        "player_id": 3925,
+        "quotation": 8.5,
+        "club": "MIL",
+        "opponent": "VIR"
+      },
+      {
+        "name": "Fodzo Dada",
+        "position": "G",
+        "points": -1.0,
+        "role": "starter",
+        "captain": false,
+        "raw_points": -1.0,
+        "full_name": "Marc-owen Fodzo Dada",
+        "player_id": 11521,
+        "quotation": 5.3,
+        "club": "ASV",
+        "opponent": "PAO"
+      },
+      {
+        "name": "Parra",
+        "position": "F",
+        "points": 7.0,
+        "role": "6th man",
+        "captain": false,
+        "raw_points": 7.0,
+        "full_name": "Joel Parra",
+        "player_id": 3973,
+        "quotation": 6.7,
+        "club": "BAR",
+        "opponent": "DUB"
+      },
+      {
+        "name": "Obradovic",
+        "position": "HC",
+        "points": 25.0,
+        "role": "coach",
+        "captain": false,
+        "raw_points": 25.0,
+        "full_name": "Zeljko Obradovic",
+        "player_id": 3868,
+        "quotation": 10.3,
+        "club": "PAO",
+        "opponent": "ASV"
+      },
+      {
+        "name": "Diarra",
+        "position": "C",
+        "points": 11.0,
+        "role": "bench",
+        "captain": false,
+        "raw_points": 22.0,
+        "full_name": "Aliou Diarra",
+        "player_id": 7424,
+        "quotation": 6.6,
+        "club": "VIR",
+        "opponent": "MIL"
+      },
+      {
+        "name": "Key",
+        "position": "F",
+        "points": 0.0,
+        "role": "bench",
+        "captain": false,
+        "raw_points": 0.0,
+        "full_name": "Braxton Key",
+        "player_id": 8727,
+        "quotation": 8.6,
+        "club": "FBT",
+        "opponent": "BAY"
+      },
+      {
+        "name": "Jackson",
+        "position": "F",
+        "points": 0.0,
+        "role": "bench",
+        "captain": false,
+        "raw_points": 0.0,
+        "full_name": "Edwin Jackson",
+        "player_id": 4005,
+        "quotation": 4.5,
+        "club": "ASV",
+        "opponent": "PAO"
+      },
+      {
+        "name": "Dibartolomeo",
+        "position": "G",
+        "points": 0.0,
+        "role": "bench",
+        "captain": false,
+        "raw_points": 0.0,
+        "full_name": "John Dibartolomeo",
+        "player_id": 3988,
+        "quotation": 4.2,
+        "club": "MTA",
+        "opponent": "BJK"
+      }
+    ],
+    "fantasy_team_id": 2994378,
+    "season_points": 2271.35,
+    "global_rank": 95549,
+    "team_value_change": 0.8,
+    "num_trades": 4,
+    "wildcard_used": false,
+    "trades_in": [
+      {
+        "player_id": 7424,
+        "name": "Diarra",
+        "full_name": "Aliou Diarra",
+        "position": "C",
+        "club": "VIR",
+        "quotation": 6.6
+      },
+      {
+        "player_id": 8727,
+        "name": "Key",
+        "full_name": "Braxton Key",
+        "position": "F",
+        "club": "FBT",
+        "quotation": 8.6
+      },
+      {
+        "player_id": 3925,
+        "name": "Hall",
+        "full_name": "Devon Hall",
+        "position": "G",
+        "club": "MIL",
+        "quotation": 8.5
+      },
+      {
+        "player_id": 11521,
+        "name": "Fodzo Dada",
+        "full_name": "Marc-owen Fodzo Dada",
+        "position": "G",
+        "club": "ASV",
+        "quotation": 5.3
+      }
+    ],
+    "trades_out": [
+      {
+        "player_id": 8846,
+        "name": "Jekiri",
+        "full_name": "Tonye Jekiri",
+        "position": "C",
+        "club": "PAR",
+        "quotation": 8.3
+      },
+      {
+        "player_id": 3983,
+        "name": "Davidovac",
+        "full_name": "Dejan Davidovac",
+        "position": "F",
+        "club": "CZV",
+        "quotation": 4.4
+      },
+      {
+        "player_id": 3824,
+        "name": "Vildoza",
+        "full_name": "Luca Vildoza",
+        "position": "G",
+        "club": "PAR",
+        "quotation": 7.7
+      },
+      {
+        "player_id": 3831,
+        "name": "Thompson",
+        "full_name": "Darius Thompson",
+        "position": "G",
+        "club": "MIL",
+        "quotation": 8.7
+      }
+    ]
+  },
+  {
+    "team_owner": "STEFAN GABRIC",
+    "team_name": "Bapete",
+    "round": 2,
+    "total_points": 148.3,
+    "players": [
+      {
+        "name": "Oturu",
+        "position": "C",
+        "points": 9.9,
+        "role": "starter",
+        "captain": false,
+        "raw_points": 9.9,
+        "full_name": "Dan Oturu",
+        "player_id": 3857,
+        "quotation": 14.9,
+        "club": "HTA",
+        "opponent": "CZV"
+      },
+      {
+        "name": "Vezenkov",
+        "position": "F",
+        "points": 28.6,
+        "role": "starter",
+        "captain": false,
+        "raw_points": 28.6,
+        "full_name": "Sasha Vezenkov",
+        "player_id": 3766,
+        "quotation": 17.6,
+        "club": "OLY",
+        "opponent": "ZAL"
+      },
+      {
+        "name": "Jones",
+        "position": "G",
+        "points": 57.2,
+        "role": "starter",
+        "captain": true,
+        "raw_points": 28.6,
+        "full_name": "Carlik Jones",
+        "player_id": 3791,
+        "quotation": 14.5,
+        "club": "PAR",
+        "opponent": "PBB"
+      },
+      {
+        "name": "Francisco",
+        "position": "G",
+        "points": 27.5,
+        "role": "starter",
+        "captain": false,
+        "raw_points": 27.5,
+        "full_name": "Sylvain Francisco",
+        "player_id": 3887,
+        "quotation": 14.9,
+        "club": "PAO",
+        "opponent": "ASV"
+      },
+      {
+        "name": "Fodzo Dada",
+        "position": "G",
+        "points": -1.0,
+        "role": "starter",
+        "captain": false,
+        "raw_points": -1.0,
+        "full_name": "Marc-owen Fodzo Dada",
+        "player_id": 11521,
+        "quotation": 5.3,
+        "club": "ASV",
+        "opponent": "PAO"
+      },
+      {
+        "name": "Lakic",
+        "position": "F",
+        "points": 1.1,
+        "role": "6th man",
+        "captain": false,
+        "raw_points": 1.1,
+        "full_name": "Arijan Lakic",
+        "player_id": 3976,
+        "quotation": 4,
+        "club": "PAR",
+        "opponent": "PBB"
+      },
+      {
+        "name": "Obradovic",
+        "position": "HC",
+        "points": 25.0,
+        "role": "coach",
+        "captain": false,
+        "raw_points": 25.0,
+        "full_name": "Zeljko Obradovic",
+        "player_id": 3868,
+        "quotation": 10.3,
+        "club": "PAO",
+        "opponent": "ASV"
+      },
+      {
+        "name": "Ricci",
+        "position": "F",
+        "points": 0.0,
+        "role": "bench",
+        "captain": false,
+        "raw_points": 0.0,
+        "full_name": "Giampaolo Ricci",
+        "player_id": 4012,
+        "quotation": 4.5,
+        "club": "MIL",
+        "opponent": "VIR"
+      },
+      {
+        "name": "Diop",
+        "position": "C",
+        "points": 0.0,
+        "role": "bench",
+        "captain": false,
+        "raw_points": 0.0,
+        "full_name": "Ousmane Diop",
+        "player_id": 4009,
+        "quotation": 4,
+        "club": "MIL",
+        "opponent": "VIR"
+      },
+      {
+        "name": "Key",
+        "position": "F",
+        "points": 0.0,
+        "role": "bench",
+        "captain": false,
+        "raw_points": 0.0,
+        "full_name": "Braxton Key",
+        "player_id": 8727,
+        "quotation": 8.6,
+        "club": "FBT",
+        "opponent": "BAY"
+      },
+      {
+        "name": "Flaccadori",
+        "position": "G",
+        "points": 0.0,
+        "role": "bench",
+        "captain": false,
+        "raw_points": 0.0,
+        "full_name": "Diego Flaccadori",
+        "player_id": 4013,
+        "quotation": 4,
+        "club": "MIL",
+        "opponent": "VIR"
+      }
+    ],
+    "fantasy_team_id": 2674330,
+    "season_points": 2264.4,
+    "global_rank": 96969,
+    "team_value_change": 0.6,
+    "num_trades": 4,
+    "wildcard_used": false,
+    "trades_in": [
+      {
+        "player_id": 3857,
+        "name": "Oturu",
+        "full_name": "Dan Oturu",
+        "position": "C",
+        "club": "HTA",
+        "quotation": 14.9
+      },
+      {
+        "player_id": 4012,
+        "name": "Ricci",
+        "full_name": "Giampaolo Ricci",
+        "position": "F",
+        "club": "MIL",
+        "quotation": 4.5
+      },
+      {
+        "player_id": 3887,
+        "name": "Francisco",
+        "full_name": "Sylvain Francisco",
+        "position": "G",
+        "club": "PAO",
+        "quotation": 14.9
+      },
+      {
+        "player_id": 11521,
+        "name": "Fodzo Dada",
+        "full_name": "Marc-owen Fodzo Dada",
+        "position": "G",
+        "club": "ASV",
+        "quotation": 5.3
+      }
+    ],
+    "trades_out": [
+      {
+        "player_id": 11549,
+        "name": "Valanciunas",
+        "full_name": "Jonas Valanciunas",
+        "position": "C",
+        "club": "ZAL",
+        "quotation": 15.5
+      },
+      {
+        "player_id": 3973,
+        "name": "Parra",
+        "full_name": "Joel Parra",
+        "position": "F",
+        "club": "BAR",
+        "quotation": 7
+      },
+      {
+        "player_id": 3851,
+        "name": "Feliz",
+        "full_name": "Andres Feliz",
+        "position": "G",
+        "club": "RMB",
+        "quotation": 6.2
+      },
+      {
+        "player_id": 3888,
+        "name": "Brown",
+        "full_name": "Sterling Brown",
+        "position": "G",
+        "club": "ZAL",
+        "quotation": 10.6
+      }
+    ]
+  },
+  {
+    "team_owner": "NENAD LJUBISIC",
+    "team_name": "Skuni Pen",
+    "round": 2,
+    "total_points": 125.55,
+    "players": [
+      {
+        "name": "Wright",
+        "position": "C",
+        "points": 17.6,
+        "role": "starter",
+        "captain": false,
+        "raw_points": 17.6,
+        "full_name": "Moses Wright",
+        "player_id": 3843,
+        "quotation": 13.7,
+        "club": "MIL",
+        "opponent": "VIR"
+      },
+      {
+        "name": "Vezenkov",
+        "position": "F",
+        "points": 57.2,
+        "role": "starter",
+        "captain": true,
+        "raw_points": 28.6,
+        "full_name": "Sasha Vezenkov",
+        "player_id": 3766,
+        "quotation": 17.6,
+        "club": "OLY",
+        "opponent": "ZAL"
+      },
+      {
+        "name": "Key",
+        "position": "F",
+        "points": 0.0,
+        "role": "starter",
+        "captain": false,
+        "raw_points": 0.0,
+        "full_name": "Braxton Key",
+        "player_id": 8727,
+        "quotation": 8.6,
+        "club": "FBT",
+        "opponent": "BAY"
+      },
+      {
+        "name": "Shorts",
+        "position": "G",
+        "points": 22.0,
+        "role": "starter",
+        "captain": false,
+        "raw_points": 22.0,
+        "full_name": "TJ Shorts",
+        "player_id": 3795,
+        "quotation": 15.1,
+        "club": "VBC",
+        "opponent": "KBA"
+      },
+      {
+        "name": "Jones",
+        "position": "G",
+        "points": 28.6,
+        "role": "starter",
+        "captain": false,
+        "raw_points": 28.6,
+        "full_name": "Carlik Jones",
+        "player_id": 3791,
+        "quotation": 14.5,
+        "club": "PAR",
+        "opponent": "PBB"
+      },
+      {
+        "name": "Stevens",
+        "position": "F",
+        "points": 11.0,
+        "role": "6th man",
+        "captain": false,
+        "raw_points": 11.0,
+        "full_name": "Lamar Stevens",
+        "player_id": 7209,
+        "quotation": 8.3,
+        "club": "PAR",
+        "opponent": "PBB"
+      },
+      {
+        "name": "Kattash",
+        "position": "HC",
+        "points": -10.0,
+        "role": "coach",
+        "captain": false,
+        "raw_points": -10.0,
+        "full_name": "Oded Kattash",
+        "player_id": 3961,
+        "quotation": 6.2,
+        "club": "MTA",
+        "opponent": "BJK"
+      },
+      {
+        "name": "Medarevic",
+        "position": "C",
+        "points": 0.0,
+        "role": "bench",
+        "captain": false,
+        "raw_points": 0.0,
+        "full_name": "Vojin Medarevic",
+        "player_id": 11497,
+        "quotation": 4,
+        "club": "CZV",
+        "opponent": "HTA"
+      },
+      {
+        "name": "Lakic",
+        "position": "F",
+        "points": 0.55,
+        "role": "bench",
+        "captain": false,
+        "raw_points": 1.1,
+        "full_name": "Arijan Lakic",
+        "player_id": 3976,
+        "quotation": 4,
+        "club": "PAR",
+        "opponent": "PBB"
+      },
+      {
+        "name": "Miljenovic",
+        "position": "G",
+        "points": -0.5,
+        "role": "bench",
+        "captain": false,
+        "raw_points": -1.0,
+        "full_name": "Stefan Miljenovic",
+        "player_id": 7246,
+        "quotation": 4,
+        "club": "CZV",
+        "opponent": "HTA"
+      },
+      {
+        "name": "Saint-supery",
+        "position": "G",
+        "points": -0.9,
+        "role": "bench",
+        "captain": false,
+        "raw_points": -1.8,
+        "full_name": "Mario Saint-supery",
+        "player_id": 11540,
+        "quotation": 4.9,
+        "club": "VBC",
+        "opponent": "KBA"
+      }
+    ],
+    "fantasy_team_id": 2731441,
+    "season_points": 2227.4,
+    "global_rank": 229680,
+    "team_value_change": 0.2,
+    "num_trades": 4,
+    "wildcard_used": false,
+    "trades_in": [
+      {
+        "player_id": 7209,
+        "name": "Stevens",
+        "full_name": "Lamar Stevens",
+        "position": "F",
+        "club": "PAR",
+        "quotation": 8.3
+      },
+      {
+        "player_id": 8727,
+        "name": "Key",
+        "full_name": "Braxton Key",
+        "position": "F",
+        "club": "FBT",
+        "quotation": 8.6
+      },
+      {
+        "player_id": 7246,
+        "name": "Miljenovic",
+        "full_name": "Stefan Miljenovic",
+        "position": "G",
+        "club": "CZV",
+        "quotation": 4
+      },
+      {
+        "player_id": 11540,
+        "name": "Saint-supery",
+        "full_name": "Mario Saint-supery",
+        "position": "G",
+        "club": "VBC",
+        "quotation": 4.9
+      }
+    ],
+    "trades_out": [
+      {
+        "player_id": 3973,
+        "name": "Parra",
+        "full_name": "Joel Parra",
+        "position": "F",
+        "club": "BAR",
+        "quotation": 7
+      },
+      {
+        "player_id": 8644,
+        "name": "Joksimovic",
+        "full_name": "Stefan Joksimovic",
+        "position": "F",
+        "club": "KBA",
+        "quotation": 4
+      },
+      {
+        "player_id": 3851,
+        "name": "Feliz",
+        "full_name": "Andres Feliz",
+        "position": "G",
+        "club": "RMB",
+        "quotation": 6.2
+      },
+      {
+        "player_id": 3930,
+        "name": "Madar",
+        "full_name": "Yam Madar",
+        "position": "G",
+        "club": "MTA",
+        "quotation": 8.8
+      }
+    ]
+  },
+  {
+    "team_owner": "SIMO TRKULJA",
+    "team_name": "ZVEZDA SRBIJA NIKAD JUGOSLAVIA",
+    "round": 2,
+    "total_points": 124.95,
+    "players": [
+      {
+        "name": "Oturu",
+        "position": "C",
+        "points": 9.9,
+        "role": "starter",
+        "captain": false,
+        "raw_points": 9.9,
+        "full_name": "Dan Oturu",
+        "player_id": 3857,
+        "quotation": 14.9,
+        "club": "HTA",
+        "opponent": "CZV"
+      },
+      {
+        "name": "Nwora",
+        "position": "F",
+        "points": 14.0,
+        "role": "starter",
+        "captain": false,
+        "raw_points": 14.0,
+        "full_name": "Jordan Nwora",
+        "player_id": 3793,
+        "quotation": 12.8,
+        "club": "CZV",
+        "opponent": "HTA"
+      },
+      {
+        "name": "Shorts",
+        "position": "G",
+        "points": 44.0,
+        "role": "starter",
+        "captain": true,
+        "raw_points": 22.0,
+        "full_name": "TJ Shorts",
+        "player_id": 3795,
+        "quotation": 15.1,
+        "club": "VBC",
+        "opponent": "KBA"
+      },
+      {
+        "name": "Francisco",
+        "position": "G",
+        "points": 27.5,
+        "role": "starter",
+        "captain": false,
+        "raw_points": 27.5,
+        "full_name": "Sylvain Francisco",
+        "player_id": 3887,
+        "quotation": 14.9,
+        "club": "PAO",
+        "opponent": "ASV"
+      },
+      {
+        "name": "Fodzo Dada",
+        "position": "G",
+        "points": -1.0,
+        "role": "starter",
+        "captain": false,
+        "raw_points": -1.0,
+        "full_name": "Marc-owen Fodzo Dada",
+        "player_id": 11521,
+        "quotation": 5.3,
+        "club": "ASV",
+        "opponent": "PAO"
+      },
+      {
+        "name": "Parra",
+        "position": "F",
+        "points": 7.0,
+        "role": "6th man",
+        "captain": false,
+        "raw_points": 7.0,
+        "full_name": "Joel Parra",
+        "player_id": 3973,
+        "quotation": 6.7,
+        "club": "BAR",
+        "opponent": "DUB"
+      },
+      {
+        "name": "Albert",
+        "position": "HC",
+        "points": 25.0,
+        "role": "coach",
+        "captain": false,
+        "raw_points": 25.0,
+        "full_name": "Xavier Albert",
+        "player_id": 4255,
+        "quotation": 7.1,
+        "club": "VBC",
+        "opponent": "KBA"
+      },
+      {
+        "name": "Medarevic",
+        "position": "C",
+        "points": 0.0,
+        "role": "bench",
+        "captain": false,
+        "raw_points": 0.0,
+        "full_name": "Vojin Medarevic",
+        "player_id": 11497,
+        "quotation": 4,
+        "club": "CZV",
+        "opponent": "HTA"
+      },
+      {
+        "name": "Key",
+        "position": "F",
+        "points": 0.0,
+        "role": "bench",
+        "captain": false,
+        "raw_points": 0.0,
+        "full_name": "Braxton Key",
+        "player_id": 8727,
+        "quotation": 8.6,
+        "club": "FBT",
+        "opponent": "BAY"
+      },
+      {
+        "name": "Lakic",
+        "position": "F",
+        "points": 0.55,
+        "role": "bench",
+        "captain": false,
+        "raw_points": 1.1,
+        "full_name": "Arijan Lakic",
+        "player_id": 3976,
+        "quotation": 4,
+        "club": "PAR",
+        "opponent": "PBB"
+      },
+      {
+        "name": "Kramer",
+        "position": "G",
+        "points": -2.0,
+        "role": "bench",
+        "captain": false,
+        "raw_points": -4.0,
+        "full_name": "David Kramer",
+        "player_id": 7225,
+        "quotation": 6.6,
+        "club": "CZV",
+        "opponent": "HTA"
+      }
+    ],
+    "fantasy_team_id": 2672321,
+    "season_points": 2272.6,
+    "global_rank": 231824,
+    "team_value_change": -0.3,
+    "num_trades": 4,
+    "wildcard_used": false,
+    "trades_in": [
+      {
+        "player_id": 3973,
+        "name": "Parra",
+        "full_name": "Joel Parra",
+        "position": "F",
+        "club": "BAR",
+        "quotation": 6.7
+      },
+      {
+        "player_id": 8727,
+        "name": "Key",
+        "full_name": "Braxton Key",
+        "position": "F",
+        "club": "FBT",
+        "quotation": 8.6
+      },
+      {
+        "player_id": 11521,
+        "name": "Fodzo Dada",
+        "full_name": "Marc-owen Fodzo Dada",
+        "position": "G",
+        "club": "ASV",
+        "quotation": 5.3
+      },
+      {
+        "player_id": 4255,
+        "name": "Albert",
+        "full_name": "Xavier Albert",
+        "position": "HC",
+        "club": "VBC",
+        "quotation": 7.1
+      }
+    ],
+    "trades_out": [
+      {
+        "player_id": 3933,
+        "name": "Cavaliere",
+        "full_name": "Leopold Cavaliere",
+        "position": "F",
+        "club": "PBB",
+        "quotation": 4.8
+      },
+      {
+        "player_id": 3950,
+        "name": "Dobric",
+        "full_name": "Ognjen Dobric",
+        "position": "F",
+        "club": "CZV",
+        "quotation": 5
+      },
+      {
+        "player_id": 3831,
+        "name": "Thompson",
+        "full_name": "Darius Thompson",
+        "position": "G",
+        "club": "MIL",
+        "quotation": 8.7
+      },
+      {
+        "player_id": 3885,
+        "name": "Bartzokas",
+        "full_name": "Georgios Bartzokas",
+        "position": "HC",
+        "club": "OLY",
+        "quotation": 10
+      }
+    ]
+  }
+]
