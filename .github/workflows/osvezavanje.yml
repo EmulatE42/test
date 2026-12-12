@@ -1,9 +1,7 @@
 name: Osvežavanje tabela
 
 on:
-  schedule:
-    - cron: "30 * * * *"      # svakog sata (u :30, da se izbegne gužva na pun sat)
-  workflow_dispatch:          # ručno pokretanje: Actions -> Osvežavanje tabela -> Run workflow
+  workflow_dispatch:          # pokreće ga cron-job.org svakog sata, ili ručno: Actions -> Run workflow
   push:
     branches: [main]
     paths-ignore: ["podaci2/**", "podaci_igraci/**", "podaci_raspored/**"]
@@ -50,6 +48,7 @@ jobs:
             echo "Nema novih podataka."
           else
             git commit -m "Podaci osveženi $(date -u '+%Y-%m-%d %H:%M') UTC"
+            git pull --rebase
             git push
           fi
 
