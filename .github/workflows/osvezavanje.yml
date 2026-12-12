@@ -2,7 +2,7 @@ name: Osvežavanje tabela
 
 on:
   schedule:
-    - cron: "7 * * * *"      # svakog sata (u :07, da se izbegne gužva na pun sat)
+    - cron: "30 * * * *"      # svakog sata (u :30, da se izbegne gužva na pun sat)
   workflow_dispatch:          # ručno pokretanje: Actions -> Osvežavanje tabela -> Run workflow
   push:
     branches: [main]
