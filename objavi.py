@@ -27,6 +27,7 @@ IZLAZ = os.path.join(glavni.BASE_DIR, "site")
 # Koje tabele idu na stranicu: (deo naslova iz glavni.py, id sekcije, naslov na stranici)
 TABELE = [
     ("UKUPNA RANG TABELA", "rang", "🏆 Ukupna rang tabela"),
+    ("UČINAK I ALL-PLAY", "ucinak", "📊 Učinak (najbolje/najgore kolo, pobede u kolu, all-play)"),
     ("TABELA DUGOVANJA", "dugovanja", "💸 Dugovanja i kazne"),
     ("ZA DLAKU", "za-dlaku", f"😅 Za dlaku (razlika do {glavni.BLIZU_KAZNE_RAZLIKA} bodova na granici kazne)"),
     ("BODOVI PO ULOGAMA", "uloge", "🧩 Bodovi po ulogama"),
